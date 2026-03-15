@@ -1,0 +1,95 @@
+C:\Users\User\OneDrive\Documents\EDOY FILES\Codes for FINALS\Techforge\Beta Version\Beta Version\bin\Debug\Beta Version.exe.config
+C:\Users\User\OneDrive\Documents\EDOY FILES\Codes for FINALS\Techforge\Beta Version\Beta Version\bin\Debug\Beta Version.exe
+C:\Users\User\OneDrive\Documents\EDOY FILES\Codes for FINALS\Techforge\Beta Version\Beta Version\bin\Debug\Beta Version.pdb
+C:\Users\User\OneDrive\Documents\EDOY FILES\Codes for FINALS\Techforge\Beta Version\Beta Version\obj\Debug\Beta Version.csproj.AssemblyReference.cache
+C:\Users\User\OneDrive\Documents\EDOY FILES\Codes for FINALS\Techforge\Beta Version\Beta Version\obj\Debug\Beta_Version.Form1.resources
+C:\Users\User\OneDrive\Documents\EDOY FILES\Codes for FINALS\Techforge\Beta Version\Beta Version\obj\Debug\Beta_Version.Properties.Resources.resources
+C:\Users\User\OneDrive\Documents\EDOY FILES\Codes for FINALS\Techforge\Beta Version\Beta Version\obj\Debug\Beta Version.csproj.GenerateResource.cache
+C:\Users\User\OneDrive\Documents\EDOY FILES\Codes for FINALS\Techforge\Beta Version\Beta Version\obj\Debug\Beta Version.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Documents\EDOY FILES\Codes for FINALS\Techforge\Beta Version\Beta Version\obj\Debug\Beta Version.exe
+C:\Users\User\OneDrive\Documents\EDOY FILES\Codes for FINALS\Techforge\Beta Version\Beta Version\obj\Debug\Beta Version.pdb
+C:\Users\User\OneDrive\Documents\EDOY FILES\Codes for FINALS\Techforge\Beta Version\Beta Version\obj\Debug\Beta_Version.Form2.resources
+C:\Users\ACT-STUDENT\Desktop\Beta Version\Beta Version\bin\Debug\Beta Version.exe.config
+C:\Users\ACT-STUDENT\Desktop\Beta Version\Beta Version\bin\Debug\Beta Version.exe
+C:\Users\ACT-STUDENT\Desktop\Beta Version\Beta Version\bin\Debug\Beta Version.pdb
+C:\Users\ACT-STUDENT\Desktop\Beta Version\Beta Version\obj\Debug\Beta Version.csproj.AssemblyReference.cache
+C:\Users\ACT-STUDENT\Desktop\Beta Version\Beta Version\obj\Debug\Beta_Version.Form1.resources
+C:\Users\ACT-STUDENT\Desktop\Beta Version\Beta Version\obj\Debug\Beta_Version.Form2.resources
+C:\Users\ACT-STUDENT\Desktop\Beta Version\Beta Version\obj\Debug\Beta_Version.Properties.Resources.resources
+C:\Users\ACT-STUDENT\Desktop\Beta Version\Beta Version\obj\Debug\Beta Version.csproj.GenerateResource.cache
+C:\Users\ACT-STUDENT\Desktop\Beta Version\Beta Version\obj\Debug\Beta Version.csproj.CoreCompileInputs.cache
+C:\Users\ACT-STUDENT\Desktop\Beta Version\Beta Version\obj\Debug\Beta Version.exe
+C:\Users\ACT-STUDENT\Desktop\Beta Version\Beta Version\obj\Debug\Beta Version.pdb
+C:\Users\ACT-STUDENT\Desktop\Beta Version\Beta Version\obj\Debug\Beta_Version.Form3.resources
+C:\Users\User\Downloads\Beta Version\Beta Version\bin\Debug\Beta Version.exe.config
+C:\Users\User\Downloads\Beta Version\Beta Version\bin\Debug\Beta Version.exe
+C:\Users\User\Downloads\Beta Version\Beta Version\bin\Debug\Beta Version.pdb
+C:\Users\User\Downloads\Beta Version\Beta Version\obj\Debug\Beta Version.csproj.AssemblyReference.cache
+C:\Users\User\Downloads\Beta Version\Beta Version\obj\Debug\Beta_Version.Form1.resources
+C:\Users\User\Downloads\Beta Version\Beta Version\obj\Debug\Beta_Version.Form2.resources
+C:\Users\User\Downloads\Beta Version\Beta Version\obj\Debug\Beta_Version.Form3.resources
+C:\Users\User\Downloads\Beta Version\Beta Version\obj\Debug\Beta_Version.Properties.Resources.resources
+C:\Users\User\Downloads\Beta Version\Beta Version\obj\Debug\Beta Version.csproj.GenerateResource.cache
+C:\Users\User\Downloads\Beta Version\Beta Version\obj\Debug\Beta Version.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\Beta Version\Beta Version\obj\Debug\Beta Version.exe
+C:\Users\User\Downloads\Beta Version\Beta Version\obj\Debug\Beta Version.pdb
+C:\Users\Dell\Desktop\Beta Version\Beta Version\bin\Debug\Beta Version.exe.config
+C:\Users\Dell\Desktop\Beta Version\Beta Version\bin\Debug\Beta Version.exe
+C:\Users\Dell\Desktop\Beta Version\Beta Version\bin\Debug\Beta Version.pdb
+C:\Users\Dell\Desktop\Beta Version\Beta Version\obj\Debug\Beta Version.csproj.AssemblyReference.cache
+C:\Users\Dell\Desktop\Beta Version\Beta Version\obj\Debug\Beta_Version.Form1.resources
+C:\Users\Dell\Desktop\Beta Version\Beta Version\obj\Debug\Beta_Version.Form2.resources
+C:\Users\Dell\Desktop\Beta Version\Beta Version\obj\Debug\Beta_Version.Properties.Resources.resources
+C:\Users\Dell\Desktop\Beta Version\Beta Version\obj\Debug\Beta Version.csproj.GenerateResource.cache
+C:\Users\Dell\Desktop\Beta Version\Beta Version\obj\Debug\Beta Version.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\Beta Version\Beta Version\obj\Debug\Beta Version.exe
+C:\Users\Dell\Desktop\Beta Version\Beta Version\obj\Debug\Beta Version.pdb
+C:\Users\Dell\Desktop\Beta Version\Beta Version\obj\Debug\Beta_Version.Receipt.resources
+C:\Users\User\OneDrive\Desktop\Beta Version\Beta Version\bin\Debug\Beta Version.exe.config
+C:\Users\User\OneDrive\Desktop\Beta Version\Beta Version\bin\Debug\Beta Version.exe
+C:\Users\User\OneDrive\Desktop\Beta Version\Beta Version\bin\Debug\Beta Version.pdb
+C:\Users\User\OneDrive\Desktop\Beta Version\Beta Version\obj\Debug\Beta Version.csproj.AssemblyReference.cache
+C:\Users\User\OneDrive\Desktop\Beta Version\Beta Version\obj\Debug\Beta_Version.Form1.resources
+C:\Users\User\OneDrive\Desktop\Beta Version\Beta Version\obj\Debug\Beta_Version.Form2.resources
+C:\Users\User\OneDrive\Desktop\Beta Version\Beta Version\obj\Debug\Beta_Version.Receipt.resources
+C:\Users\User\OneDrive\Desktop\Beta Version\Beta Version\obj\Debug\Beta_Version.Properties.Resources.resources
+C:\Users\User\OneDrive\Desktop\Beta Version\Beta Version\obj\Debug\Beta Version.csproj.GenerateResource.cache
+C:\Users\User\OneDrive\Desktop\Beta Version\Beta Version\obj\Debug\Beta Version.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Desktop\Beta Version\Beta Version\obj\Debug\Beta Version.exe
+C:\Users\User\OneDrive\Desktop\Beta Version\Beta Version\obj\Debug\Beta Version.pdb
+C:\Users\User\OneDrive\Desktop\Beta Version 2.0\Beta Version\bin\Debug\Beta Version.exe.config
+C:\Users\User\OneDrive\Desktop\Beta Version 2.0\Beta Version\bin\Debug\Beta Version.exe
+C:\Users\User\OneDrive\Desktop\Beta Version 2.0\Beta Version\bin\Debug\Beta Version.pdb
+C:\Users\User\OneDrive\Desktop\Beta Version 2.0\Beta Version\obj\Debug\Beta Version.csproj.AssemblyReference.cache
+C:\Users\User\OneDrive\Desktop\Beta Version 2.0\Beta Version\obj\Debug\Beta_Version.Form1.resources
+C:\Users\User\OneDrive\Desktop\Beta Version 2.0\Beta Version\obj\Debug\Beta_Version.Form2.resources
+C:\Users\User\OneDrive\Desktop\Beta Version 2.0\Beta Version\obj\Debug\Beta_Version.Receipt.resources
+C:\Users\User\OneDrive\Desktop\Beta Version 2.0\Beta Version\obj\Debug\Beta_Version.Properties.Resources.resources
+C:\Users\User\OneDrive\Desktop\Beta Version 2.0\Beta Version\obj\Debug\Beta Version.csproj.GenerateResource.cache
+C:\Users\User\OneDrive\Desktop\Beta Version 2.0\Beta Version\obj\Debug\Beta Version.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Desktop\Beta Version 2.0\Beta Version\obj\Debug\Beta Version.exe
+C:\Users\User\OneDrive\Desktop\Beta Version 2.0\Beta Version\obj\Debug\Beta Version.pdb
+C:\Users\Dell\Desktop\Beta Version 2.0\Beta Version\bin\Debug\Beta Version.exe.config
+C:\Users\Dell\Desktop\Beta Version 2.0\Beta Version\bin\Debug\Beta Version.exe
+C:\Users\Dell\Desktop\Beta Version 2.0\Beta Version\bin\Debug\Beta Version.pdb
+C:\Users\Dell\Desktop\Beta Version 2.0\Beta Version\obj\Debug\Beta Version.csproj.AssemblyReference.cache
+C:\Users\Dell\Desktop\Beta Version 2.0\Beta Version\obj\Debug\Beta_Version.Form1.resources
+C:\Users\Dell\Desktop\Beta Version 2.0\Beta Version\obj\Debug\Beta_Version.Form2.resources
+C:\Users\Dell\Desktop\Beta Version 2.0\Beta Version\obj\Debug\Beta_Version.Receipt.resources
+C:\Users\Dell\Desktop\Beta Version 2.0\Beta Version\obj\Debug\Beta_Version.Properties.Resources.resources
+C:\Users\Dell\Desktop\Beta Version 2.0\Beta Version\obj\Debug\Beta Version.csproj.GenerateResource.cache
+C:\Users\Dell\Desktop\Beta Version 2.0\Beta Version\obj\Debug\Beta Version.csproj.CoreCompileInputs.cache
+C:\Users\Dell\Desktop\Beta Version 2.0\Beta Version\obj\Debug\Beta Version.exe
+C:\Users\Dell\Desktop\Beta Version 2.0\Beta Version\obj\Debug\Beta Version.pdb
+C:\Users\User\Downloads\latest\Beta Version 2.0\Beta Version\bin\Debug\Beta Version.exe.config
+C:\Users\User\Downloads\latest\Beta Version 2.0\Beta Version\bin\Debug\Beta Version.exe
+C:\Users\User\Downloads\latest\Beta Version 2.0\Beta Version\bin\Debug\Beta Version.pdb
+C:\Users\User\Downloads\latest\Beta Version 2.0\Beta Version\obj\Debug\Beta Version.csproj.AssemblyReference.cache
+C:\Users\User\Downloads\latest\Beta Version 2.0\Beta Version\obj\Debug\Beta_Version.Form1.resources
+C:\Users\User\Downloads\latest\Beta Version 2.0\Beta Version\obj\Debug\Beta_Version.Form2.resources
+C:\Users\User\Downloads\latest\Beta Version 2.0\Beta Version\obj\Debug\Beta_Version.Receipt.resources
+C:\Users\User\Downloads\latest\Beta Version 2.0\Beta Version\obj\Debug\Beta_Version.Properties.Resources.resources
+C:\Users\User\Downloads\latest\Beta Version 2.0\Beta Version\obj\Debug\Beta Version.csproj.GenerateResource.cache
+C:\Users\User\Downloads\latest\Beta Version 2.0\Beta Version\obj\Debug\Beta Version.csproj.CoreCompileInputs.cache
+C:\Users\User\Downloads\latest\Beta Version 2.0\Beta Version\obj\Debug\Beta Version.exe
+C:\Users\User\Downloads\latest\Beta Version 2.0\Beta Version\obj\Debug\Beta Version.pdb
